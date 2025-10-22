@@ -21,8 +21,7 @@ You can tweak everything to your liking. The parameters are self explanatory and
 
 The parameters to configure image dimensions have been enhanced to not only accept numerical values, but to accept parameters with an appended `!` which results in a force-canvas-size mode. Images are re-sized to fit and placed centered inside the fixed canvas instead of resizing the image to just one of the dimensions if it doesn't feature the same aspect ratio as the settings. 
 
-That sounds too complicated? Trust me, it isn't. Just see for yourself: Configure a nice colored background and test both values with and without the appended `!`. Read more about it in this document's [Image Dimensions](c_dimensions.md) section.
-
+That sounds too complicated? Trust me, it isn't. Just see for yourself: Configure a nice colored background and test both values with and without the appended `!`. Read more about it in this document's [Image Dimensions](https://github.com/lat9/zen_Image-Handler/wiki/Configuration#image-dimensions) section.
 
 ### [Cache File-Naming Conventions](c_cache.md)
 ### [Preferred Filetypes](c_filetypes.md)
