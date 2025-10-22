@@ -1,4 +1,11 @@
-This page contains information and, in most cases, sub-links regarding the configuration of IH<sup>5</sup>.
+This page contains information regarding the configuration of IH<sup>5</sup>. Here are some "quick" links, since the sidebox table-of-contents can be overwhelming:
+- [Configuration :: Images](https://github.com/lat9/zen_Image-Handler/wiki/Configuration#configuration--images)
+- [Cache File-Naming Conventions](https://github.com/lat9/zen_Image-Handler/wiki/Configuration#cache-file-naming-conventions)
+- [Preferred Filetypes](https://github.com/lat9/zen_Image-Handler/wiki/Configuration#preferred-filetypes)
+- [Compression Quality](https://github.com/lat9/zen_Image-Handler/wiki/Configuration#compression-quality)
+- [Background Color](https://github.com/lat9/zen_Image-Handler/wiki/Configuration#compression-quality)
+- [Watermarking](https://github.com/lat9/zen_Image-Handler/wiki/Configuration#watermarking)
+- [Image Dimensions](https://github.com/lat9/zen_Image-Handler/wiki/Configuration#image-dimensions)
 
 ## Configuration :: Images
 Image Handler<sup>5</sup> works out of the box. There's no need to configure anything if you are ok with the presets, but if you want to change the way IH deals with your images navigate to your Zen Cart admin's **Configuration :: Images** (after installation!).
@@ -118,9 +125,6 @@ To use your own watermark, simply create your own replacement watermark images u
 Please note that questions about how to create watermarks should not be posted on the support thread. There are tons of sources on the web which can provide you good guidance on creating watermarks, just Google `How to create watermarks`.
 
 ## Image Dimensions
-[Back](configuration.md "Return to the Configuration page")
-# Image Dimensions
-
 There are different approaches to setting the dimension of images.
 
 1. You can do it the "normal" way and simply specify width and height dimensions in pixels &mdash; setting width to 100 and height to 80, for example. If your image is 200x200 it will be resized to 80x80 because this is the biggest size that fits into 100x80.
@@ -136,7 +140,7 @@ If you are unsure how to set the height and width of your images, a suggested ap
 
 The reasoning here is that most shop owners (not all) will not go through the trouble and effort to make all of their product images the _same size_, nor will they have the ability to calculate the correct proportional sizes for their small and medium images (relative to the large image size). So unless you are willing to take the time to calculate what your small and medium image proportions should be relative to the large product image, it's best to set the width of the small, medium and large images, leave the height blank and let IH<sup>5</sup> and Zen Cart do the heavy lifting for you to automatically calculate the correct height.
 
-## Image Size Options (Configuration)
+### Image Size Options (Configuration)
 A huge source for confusion is the many image size options in the admin's **Configuration :: Images**. Here are some of the image-size options on that page and where they are used:
 
 | Configuration Setting | Where Used |
